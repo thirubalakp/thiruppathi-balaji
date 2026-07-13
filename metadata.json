@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TN Parcel Express",
+  "description": "Tamil Nadu\u0027s premium parcel booking and real-time tracking system. Complete with scheduled pickups, delivery hubs, and integrated payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
